@@ -1,0 +1,172 @@
+/* Hoja de estilos personalizada de Pasteleria Mil Sabores */
+:root {
+  --color-fondo: #FFF5E1;
+  --color-acento-rosa: #FFC0CB;
+  --color-acento-chocolate: #8B4513;
+  --color-texto-principal: #5D4037;
+  --color-texto-secundario: #78909C;
+  --color-gris-claro: #B0BEC5;
+  --color-blanco: #FFFFFF;
+  --color-borde: #EBDAC0;
+  --font-principal: 'Lato', sans-serif;
+  --font-encabezado: 'Pacifico', cursive;
+}
+
+body {
+  background-color: var(--color-fondo);
+  color: var(--color-texto-principal);
+  font-family: var(--font-principal);
+  min-height: 100vh;
+}
+
+h1, h2, .brand-title, .heading-script {
+  font-family: var(--font-encabezado);
+  color: var(--color-acento-chocolate);
+}
+
+h3, h4, h5, h6 {
+  font-family: var(--font-principal);
+  font-weight: 700;
+  color: var(--color-texto-principal);
+}
+
+.text-secondary-custom {
+  color: var(--color-texto-secundario);
+}
+
+.navbar-pasteleria {
+  background-color: var(--color-blanco);
+  border-bottom: 3px solid var(--color-acento-rosa);
+  box-shadow: 0 2px 10px rgba(93, 64, 55, 0.08);
+}
+
+.navbar-pasteleria .nav-link {
+  color: var(--color-texto-principal);
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+.navbar-pasteleria .nav-link:hover,
+.navbar-pasteleria .nav-link.active {
+  color: var(--color-acento-chocolate);
+}
+
+.btn-chocolate {
+  background-color: var(--color-acento-chocolate);
+  border-color: var(--color-acento-chocolate);
+  color: var(--color-blanco);
+  font-weight: 700;
+}
+
+.btn-chocolate:hover,
+.btn-chocolate:focus {
+  background-color: #6E350E;
+  border-color: #6E350E;
+  color: var(--color-blanco);
+}
+
+.btn-rosa {
+  background-color: var(--color-acento-rosa);
+  border-color: var(--color-acento-rosa);
+  color: var(--color-texto-principal);
+  font-weight: 700;
+}
+
+.btn-rosa:hover {
+  background-color: #F4A6B4;
+  border-color: #F4A6B4;
+  color: var(--color-texto-principal);
+}
+
+.hero-banner {
+  background: linear-gradient(135deg, #FFF5E1 0%, #FFE4E9 100%);
+  border: 2px solid var(--color-acento-rosa);
+  border-radius: 1rem;
+}
+
+.card-producto {
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  border-radius: 0.75rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-producto:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(139, 69, 19, 0.14);
+}
+
+.badge-oferta {
+  background-color: var(--color-acento-rosa);
+  color: var(--color-texto-principal);
+  font-weight: 700;
+}
+
+.badge-chocolate {
+  background-color: var(--color-acento-chocolate);
+  color: var(--color-blanco);
+}
+
+.precio-descuento {
+  font-size: 0.9rem;
+  color: var(--color-gris-claro);
+  text-decoration: line-through;
+}
+
+.precio-actual {
+  color: var(--color-acento-chocolate);
+  font-size: 1.3rem;
+  font-weight: 900;
+}
+
+.footer-pasteleria {
+  background-color: var(--color-texto-principal);
+  color: var(--color-fondo);
+  border-top: 4px solid var(--color-acento-rosa);
+}
+
+.footer-pasteleria a {
+  color: var(--color-acento-rosa);
+  text-decoration: none;
+}
+
+.footer-pasteleria a:hover {
+  text-decoration: underline;
+}
+
+/* Panel administrativo */
+.admin-sidebar {
+  background-color: var(--color-texto-principal);
+  color: var(--color-fondo);
+  min-height: calc(100vh - 56px);
+}
+
+.admin-sidebar .nav-link {
+  color: #F5E6D3;
+  border-radius: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.admin-sidebar .nav-link:hover,
+.admin-sidebar .nav-link.active {
+  background-color: var(--color-acento-chocolate);
+  color: var(--color-blanco);
+}
+
+.kpi-card {
+  border-radius: 0.75rem;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.img-placeholder-cake {
+  background: linear-gradient(135deg, #FFE8EC 0%, #FFF5E1 100%);
+  color: var(--color-acento-chocolate);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 190px;
+  border-bottom: 1px solid var(--color-borde);
+  border-radius: 0.75rem 0.75rem 0 0;
+}
